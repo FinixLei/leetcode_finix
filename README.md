@@ -1,6 +1,6 @@
  No. |  Level | Language | Title 
 -----|--------|----------|-------- 
- 1   | medium | C++,C,go | Two Sum [way-1](https://github.com/FinixLei/leetcode_finix/blob/master/src/1_medium_TwoSum.cpp), [way-2](https://github.com/FinixLei/leetcode_finix/blob/master/src/1_medium_TwoSum_way2.cpp), [way-3](https://github.com/FinixLei/leetcode_finix/blob/master/src/1_medium_TwoSum_way3.cpp), [way-4](https://github.com/FinixLei/leetcode_finix/blob/master/src/1_medium_TwoSum_way4.cpp),[C version](https://github.com/FinixLei/leetcode_finix/blob/master/src/1_medium_TwoSum.c, [go-version](https://github.com/FinixLei/leetcode_finix/blob/master/src/1_medium_TwoSum.go)
+ 1   | medium | C++,C,go | Two Sum [way-1](https://github.com/FinixLei/leetcode_finix/blob/master/src/1_medium_TwoSum.cpp), [way-2](https://github.com/FinixLei/leetcode_finix/blob/master/src/1_medium_TwoSum_way2.cpp), [way-3](https://github.com/FinixLei/leetcode_finix/blob/master/src/1_medium_TwoSum_way3.cpp), [way-4](https://github.com/FinixLei/leetcode_finix/blob/master/src/1_medium_TwoSum_way4.cpp),[C version](https://github.com/FinixLei/leetcode_finix/blob/master/src/1_medium_TwoSum.c), [go-version](https://github.com/FinixLei/leetcode_finix/blob/master/src/1_medium_TwoSum.go)
  2   | medium |   C++    | [Add Two Numbers](https://github.com/FinixLei/leetcode_finix/blob/master/src/1_medium_TwoSum.cpp)
  3   | medium |   C++    | [Longest Substring Without Repeated Characters](https://github.com/FinixLei/leetcode_finix/blob/master/src/3_medium_LongestSubstringWithoutRepeatingCharacters.cpp)
  4   |  hard  |   C++    | Median of Two Sorted Arrays [way-1](https://github.com/FinixLei/leetcode_finix/blob/master/src/4_hard_MedianOfTwoSortedArrays.cpp), [way-2](https://github.com/FinixLei/leetcode_finix/blob/master/src/4_hard_MedianOfTwoSortedArrays_way2.cpp)
@@ -216,6 +216,7 @@
  239 |  hard  |   C++    | [Sliding Window Maximum](https://github.com/FinixLei/leetcode_finix/blob/master/src/239_hard_SlidingWindowMaximum.cpp),[way_2](https://github.com/FinixLei/leetcode_finix/blob/master/src/239_hard_SlidingWindowMaximum_way2.cpp)
  240 | medium |   C++    | [Search a 2D Matrix II](https://github.com/FinixLei/leetcode_finix/blob/master/src/240_medium_SearchA2DMatrixII_way1.cpp),[way_2](https://github.com/FinixLei/leetcode_finix/blob/master/src/240_medium_SearchA2DMatrixII_way2.cpp)
  242 |  easy  |   C++    | [Valid Anagram](https://github.com/FinixLei/leetcode_finix/blob/master/src/242_easy_ValidAnagram.cpp)
+ 257 |  easy  |   Go     | [Binary Tree Paths](https://github.com/FinixLei/leetcode_finix/blob/master/src/257_easy_BinaryTreePaths.go)
  258 |  easy  |   C++    | [Add Digits](https://github.com/FinixLei/leetcode_finix/blob/master/src/258_easy_AddDigits.cpp)
  263 |  easy  |   C++    | [Ugly Number](https://github.com/FinixLei/leetcode_finix/blob/master/src/263_easy_UglyNumber.cpp)
  274 | medium |   C++    | [H Index](https://github.com/FinixLei/leetcode_finix/blob/master/src/274_medium_Hindex.cpp)
